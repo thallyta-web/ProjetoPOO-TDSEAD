@@ -1,0 +1,27 @@
+RECOVERYFIT | RELATÓRIO DE TESTES
+
+APROVADO | Compilação de todo o código principal com javac --release 17 (JDK 21 instalado).
+APROVADO | Integridade e chaves estrangeiras dos dois arquivos SQLite (Python sqlite3).
+APROVADO | SQL: volumes dos dados de demonstração
+APROVADO | SQL: registro profissional duplicado
+APROVADO | SQL: idade inválida
+APROVADO | SQL: quantidade negativa
+APROVADO | SQL: exclusão de paciente vinculado
+APROVADO | SQL: exclusão de fisioterapeuta vinculado
+APROVADO | SQL: sessão com referência inválida
+APROVADO | SQL: conflito de paciente
+APROVADO | SQL: conflito de fisioterapeuta
+APROVADO | SQL: status inválido
+APROVADO | SQL: CRUD de exercício
+APROVADO | SQL: cancelamento libera horário e mantém histórico
+APROVADO | SQL: inicialização preserva registros
+
+NÃO EXECUTADO | mvn clean package: Maven indisponível neste ambiente; acesso ao repositório não funcionou.
+NÃO EXECUTADO | Testes JDBC, DAOs e persistência pela aplicação Java: driver não disponível.
+NÃO EXECUTADO | Inicialização completa Swing conectada ao SQLite, navegação e fluxo dos botões.
+NÃO EXECUTADO | Validações de formulários, seleção, atualização das tabelas e relatórios pela interface.
+NÃO EXECUTADO | Inspeção visual de todas as telas e redimensionamento.
+NÃO EXECUTADO | Arquivos .form: não gerados; NetBeans GUI Builder indisponível.
+
+Os testes SQL foram realizados diretamente no SQLite, não substituem o teste integrado Java/JDBC.
+Antes da entrega, executar o roteiro manual e registrar resultados efetivos.
