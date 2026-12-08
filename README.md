@@ -1,9 +1,9 @@
 # Projeto POO (TDSEAD)
 
 **Integrantes do grupo:**
-* 1
-* 2
-* 3
+* Aleph Silva
+* Layza Reis
+* Thallyta Sanches
 
 link do vídeo no youtube:
-` link`
+https://youtu.be/vm-l4gyOzcc
